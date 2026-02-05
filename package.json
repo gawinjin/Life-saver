@@ -1,0 +1,25 @@
+{
+  "name": "life-saver",
+  "version": "1.0.0",
+  "description": "Secure 24/7 AI assistant powered by Claude Code - Always-On architecture",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun run --watch src/index.ts",
+    "daemon:start": "bun run src/daemon/proactive.ts",
+    "db:setup": "bun run src/db/setup.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "grammy": "^1.31.0",
+    "@supabase/supabase-js": "^2.47.0",
+    "openai": "^4.73.0",
+    "@google/generative-ai": "^0.21.0",
+    "elevenlabs": "^1.50.0",
+    "twilio": "^5.4.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.1.0",
+    "typescript": "^5.7.0"
+  }
+}
